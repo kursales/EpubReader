@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">EpubReader</string>
+    <string name="loading">Загрузка...</string>
+    <string name="error_title">Ошибка</string>
+    <string name="retry">Повторить</string>
+    <string name="cancel">Отмена</string>
+    <string name="back">Назад</string>
+    <string name="settings">Настройки</string>
+
+    <string name="splash_app_title">EpubReader</string>
+
+    <string name="library_title">Библиотека</string>
+    <string name="add_book">Добавить книгу</string>
+    <string name="add_book_description">Выберите EPUB-файл, имя книги и автор будут считаны автоматически из метаданных.</string>
+    <string name="pick_epub">Выбрать EPUB</string>
+
+    <string name="book_details_title">Моя книга</string>
+    <string name="reading_progress">ПРОГРЕСС ЧТЕНИЯ</string>
+    <string name="current_page">Стр %1$d</string>
+    <string name="total_pages">Всего %1$d</string>
+    <string name="total_pages_unknown">Всего —</string>
+    <string name="continue_reading">Продолжить чтение</string>
+    <string name="start_reading">Начать чтение</string>
+    <string name="choose_chapter">Выбрать главу</string>
+
+    <string name="toc_title">Оглавление</string>
+    <string name="toc_unavailable">Список глав пока недоступен</string>
+    <string name="toc_chapter_fallback">Глава %1$d</string>
+
+    <string name="reader_back">Back</string>
+    <string name="reader_toc">Table of contents</string>
+    <string name="reader_settings">Settings</string>
+    <string name="reader_no_text">No text</string>
+    <string name="reader_go_to_page">Переход на стр. %1$d</string>
+    <string name="reader_open_epub_failed">Не удалось открыть EPUB</string>
+
+    <string name="settings_reading_title">Настройки чтения</string>
+    <string name="settings_preview_page">Превью страницы</string>
+    <string name="settings_app_theme">Тема приложения</string>
+    <string name="settings_theme_system">Системная</string>
+    <string name="settings_theme_light">Светлая</string>
+    <string name="settings_theme_dark">Темная</string>
+    <string name="settings_text_size">Размер текста</string>
+    <string name="settings_size_sp">%1$d sp</string>
+    <string name="settings_font_family">Шрифт</string>
+    <string name="settings_font_serif">С засечками</string>
+    <string name="settings_font_sans">Без засечек</string>
+    <string name="settings_preview_text">Глава 7\n\nНочной поезд мягко качнулся, и строки в книге снова поплыли перед глазами. Так выглядит текст в реальном режиме чтения: межстрочный интервал и размер шрифта применяются сразу, чтобы вы видели итог до открытия книги.</string>
+</resources>

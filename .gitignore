@@ -1,0 +1,44 @@
+*.iml
+.gradle/
+local.properties
+
+# Android Studio / IntelliJ (machine-specific; keep as needed for the team)
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/deploymentTargetSelector.xml
+/.idea/deploymentTargetDropDown.xml
+/.idea/appInsightsSettings.xml
+/.idea
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Build outputs (any module, not only the repo root)
+build/
+out/
+
+# NDK
+.externalNativeBuild
+.cxx/
+
+# Tooling
+captures/
+.kotlin/
+
+# Built artifacts (if generated outside build/)
+*.apk
+*.aar
+*.aab
+*.ap_
+
+# Memory dumps, logs
+*.hprof
+*.log
+*.logcat
